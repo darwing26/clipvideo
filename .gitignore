@@ -1,0 +1,26 @@
+# Archivos personales y resultados
+/videos/
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+/*-preview.jpg
+
+# Dependencias y modelos descargados durante la instalación
+/.venv/
+/modelo/
+/modelo-small/
+/traduccion-en-es/
+__pycache__/
+*.py[cod]
+
+# Configuración privada y archivos temporales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db
